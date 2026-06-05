@@ -1,0 +1,23 @@
+[theme]
+
+# ── Pale Meadow ──────────────────────────────────────────────────────────────
+# Airy, soft, and fresh — like morning light through tall grass.
+# No dark surfaces, no heavy contrasts. Everything breathes.
+# ────────────────────────────────────────────────────────────────────────────
+
+base                    = "light"
+
+# Accent — medium sage-green, gentle yet distinct
+primaryColor            = "#3BAD72"
+
+# Base canvas — near-white with a faint warm green whisper
+backgroundColor         = "#F0F7F2"
+
+# Cards / sidebar — creamy mint, barely-there tint
+secondaryBackgroundColor = "#DCF0E5"
+
+# Body text — muted deep sage, avoids any black feel
+textColor               = "#2E5E45"
+
+# Typography — soft rounded sans for a friendly, light energy
+font                    = "sans serif"
